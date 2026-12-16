@@ -1,0 +1,1035 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000"/>
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f2f2f7"/>
+  <meta name="color-scheme" content="dark light"/>
+  <meta name="apple-mobile-web-app-capable" content="yes"/>
+  <meta name="mobile-web-app-capable" content="yes"/>
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+  <meta name="apple-mobile-web-app-title" content="Теплица"/>
+  <meta name="format-detection" content="telephone=no"/>
+  <link rel="apple-touch-icon" href="data:image/png;base64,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"/>
+  <title>Умная Теплица</title>
+<style>
+/* ====== iOS-СТИЛЬ ====== */
+:root{
+  color-scheme:dark light;
+  --bg:#000;--surface:#1c1c1e;--surface2:#2c2c2e;--elev:#48484a;
+  --border:rgba(84,84,88,.6);--text:#fff;--text-muted:rgba(235,235,245,.6);--dim:rgba(235,235,245,.3);
+  --fill:rgba(120,120,128,.36);--sw-off:#39393d;--bar:rgba(28,28,30,.78);
+  --green:#30d158;--info:#0a84ff;--warn:#ff9f0a;--danger:#ff453a;--purple:#bf5af2;
+  --radius:14px;--radius-sm:10px;
+  --font:-apple-system,BlinkMacSystemFont,'SF Pro Text','SF Pro Display','Helvetica Neue',sans-serif;
+  --mono:ui-monospace,'SF Mono',Menlo,monospace;
+}
+@media(prefers-color-scheme:light){:root{
+  --bg:#f2f2f7;--surface:#fff;--surface2:#f2f2f7;--elev:#fff;
+  --border:rgba(60,60,67,.22);--text:#000;--text-muted:rgba(60,60,67,.6);--dim:rgba(60,60,67,.3);
+  --fill:rgba(120,120,128,.16);--sw-off:#e9e9ea;--bar:rgba(249,249,249,.82);
+  --green:#34c759;--info:#007aff;--warn:#ff9500;--danger:#ff3b30;--purple:#af52de;
+}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{font-size:16px;-webkit-text-size-adjust:100%;background:var(--bg)}
+body{font-family:var(--font);background:var(--bg);color:var(--text);min-height:100vh;min-height:100dvh;line-height:1.35;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;
+  padding-top:calc(env(safe-area-inset-top) + 44px);padding-bottom:calc(49px + env(safe-area-inset-bottom) + 24px)}
+input,select,button{font-family:inherit;touch-action:manipulation}
+input,select,.esp-code-content{-webkit-user-select:text;user-select:text}
+img,canvas{max-width:100%;display:block}
+button{cursor:pointer;border:none;background:none;color:inherit;font-size:inherit;touch-action:manipulation}
+.wrap{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+
+/* --- Навбар --- */
+.navbar{position:fixed;top:0;left:0;right:0;z-index:40;padding-top:env(safe-area-inset-top);transition:background .2s,box-shadow .2s}
+.navbar.scrolled{background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 .5px 0 var(--border)}
+.nav-row{height:44px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 max(8px,env(safe-area-inset-left))}
+.nav-title{grid-column:2;font-size:17px;font-weight:600;opacity:0;transition:opacity .2s;white-space:nowrap}
+.navbar.scrolled .nav-title{opacity:1}
+.nav-back{grid-column:1;justify-self:start;display:none;align-items:center;gap:2px;min-height:44px;padding:0 8px;color:var(--info);font-size:17px}
+.nav-back.show{display:flex}
+.nav-back svg{width:12px;height:20px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.nav-act{grid-column:3;justify-self:end;position:relative;width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:var(--info)}
+.nav-act svg,.nb svg{stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.nav-act svg{width:24px;height:24px}
+.nav-act:active,.nav-back:active{opacity:.4}
+.alarm-count{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:var(--danger);color:#fff;font-size:11px;font-weight:700;display:none;align-items:center;justify-content:center;padding:0 5px}
+
+.large-title{padding:4px 4px 12px}
+.large-title h1{font-size:34px;line-height:1.1;font-weight:700;letter-spacing:.35px}
+.lt-sub{display:flex;align-items:center;gap:8px;margin-top:4px;font-size:15px;color:var(--text-muted)}
+.lt-sub.hide{display:none}
+.lt-sub .t{font-variant-numeric:tabular-nums;color:var(--green);font-weight:600}
+.pulse-dot{width:8px;height:8px;border-radius:50%;background:var(--green);flex-shrink:0;animation:pulse 2s infinite;box-shadow:0 0 8px var(--green)}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(1.3)}}
+
+/* --- Панель аварий (выпадающая) --- */
+.alarm-panel{display:none;position:fixed;z-index:35;left:max(12px,env(safe-area-inset-left));right:max(12px,env(safe-area-inset-right));top:calc(env(safe-area-inset-top) + 48px);max-width:536px;margin:0 auto;max-height:60vh;overflow-y:auto;
+  background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(24px);backdrop-filter:saturate(180%) blur(24px);border-radius:var(--radius);box-shadow:0 10px 40px rgba(0,0,0,.4)}
+.alarm-panel.open{display:block;animation:fadeIn .2s ease}
+.alarm-panel-head{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;font-size:13px;font-weight:600;border-bottom:.5px solid var(--border)}
+.alarm-item{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;font-size:14px;gap:8px;border-bottom:.5px solid var(--border)}
+.alarm-item:last-child{border-bottom:none}
+.alarm-sev-crit{color:var(--danger);font-weight:600}
+.alarm-sev-warn{color:var(--warn)}
+.alarm-sev-info{color:var(--info)}
+.alarm-dismiss{padding:6px 10px;border-radius:8px;font-size:14px;color:var(--info)}
+.alarm-dismiss:active{background:var(--fill)}
+
+/* --- Плашки на главной --- */
+.esp-bar,.outdoor-weather,.crop-mode-bar,.season-bar,.auto-bar{margin:0 0 12px;border-radius:var(--radius);background:var(--surface);padding:12px 16px}
+.esp-bar{display:flex;align-items:center;gap:10px;font-size:13px}
+.esp-status-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;background:var(--dim)}
+.esp-bar.connected .esp-status-dot{background:var(--green);box-shadow:0 0 6px var(--green)}
+.esp-bar.connecting .esp-status-dot{background:var(--warn);animation:pulse 1.5s infinite}
+.esp-bar.disconnected .esp-status-dot{background:var(--danger)}
+.esp-info{flex:1;min-width:0}
+.esp-label{font-weight:600;font-size:15px}
+.esp-sub{color:var(--text-muted);font-size:13px;margin-top:1px}
+.esp-btn{padding:7px 12px;border-radius:999px;background:var(--fill);color:var(--info);font-size:14px;font-weight:600;white-space:nowrap}
+.esp-btn:active{opacity:.5}
+.outdoor-weather{display:flex;align-items:center;gap:12px}
+.outdoor-icon{font-size:34px;flex-shrink:0}
+.outdoor-info{flex:1;min-width:0}
+.outdoor-temp{font-size:28px;font-weight:600;font-variant-numeric:tabular-nums}
+.outdoor-desc{font-size:14px;color:var(--text-muted)}
+.outdoor-updated{font-size:12px;color:var(--dim);margin-top:2px}
+.outdoor-details{display:flex;flex-direction:column;gap:3px;font-size:13px;color:var(--text-muted);flex-shrink:0}
+.crop-mode-bar{display:flex;align-items:center;gap:10px}
+.crop-mode-name{font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crop-mode-desc{font-size:13px;color:var(--text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.crop-mode-select,.sel{padding:8px 30px 8px 12px;border-radius:var(--radius-sm);background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%238e8e93' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 11px center;color:var(--text);border:none;font-size:16px;appearance:none;-webkit-appearance:none}
+.crop-mode-select{max-width:132px}
+.sel{width:100%}
+
+.season-bar{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:15px;font-weight:600}
+.season-bar.summer{background:color-mix(in srgb,var(--warn) 14%,var(--surface))}
+.season-bar.winter{background:color-mix(in srgb,var(--info) 14%,var(--surface))}
+.season-toggle{display:flex;background:var(--fill);border-radius:9px;padding:2px}
+.season-btn{padding:6px 14px;font-size:13px;font-weight:600;border-radius:7px;color:var(--text);transition:all .2s}
+.season-btn.active{background:var(--elev);box-shadow:0 1px 4px rgba(0,0,0,.3)}
+.season-btn.active.summer{color:var(--warn)}
+.season-btn.active.winter{color:var(--info)}
+.auto-bar{display:flex;align-items:center;justify-content:space-between;font-size:17px;font-weight:500}
+.auto-badge{font-size:12px;font-weight:600;padding:3px 10px;border-radius:20px}
+.auto-badge.on{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.auto-badge.off{background:color-mix(in srgb,var(--danger) 18%,transparent);color:var(--danger)}
+
+/* --- iOS-переключатель --- */
+.tog{position:relative;display:block;width:51px;height:31px;flex-shrink:0}
+.tog input{display:none}
+.tog-track{position:absolute;inset:0;border-radius:16px;background:var(--sw-off);transition:background .25s;cursor:pointer}
+.tog-track::after{content:'';position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#fff;transition:transform .25s cubic-bezier(.3,.9,.4,1);box-shadow:0 3px 8px rgba(0,0,0,.15),0 1px 1px rgba(0,0,0,.16)}
+.tog input:checked+.tog-track{background:var(--green)}
+.tog input:checked+.tog-track::after{transform:translateX(20px)}
+
+/* --- Страницы и карточки --- */
+.page{display:none}
+.page.active{display:block;animation:fadeIn .25s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.card{background:var(--surface);border-radius:var(--radius);padding:16px;margin:0 0 14px}
+.card-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;gap:8px}
+.card-title{font-size:13px;font-weight:600;letter-spacing:.4px;color:var(--text-muted);text-transform:uppercase}
+.mg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.mbox{background:var(--surface2);border-radius:12px;padding:14px 12px 12px;text-align:center}
+.mval{font-size:28px;font-weight:600;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--mc,var(--green))}
+.munit{font-size:14px;font-weight:500;color:var(--text-muted);margin-left:2px}
+.mlbl{font-size:11px;color:var(--text-muted);letter-spacing:.3px;margin-top:5px;text-transform:uppercase}
+.prog{width:100%;height:6px;background:var(--fill);border-radius:3px;margin-top:8px;overflow:hidden}
+.pf{height:100%;border-radius:3px;transition:width .5s ease}
+
+.btn{min-height:44px;padding:11px 16px;border-radius:12px;font-size:15px;font-weight:600;transition:opacity .15s,transform .15s;text-align:center;white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}
+.btn:active{opacity:.55;transform:scale(.97)}
+.btn-sm{min-height:34px;padding:6px 12px;border-radius:999px;font-size:14px}
+.btn-primary,.btn-g{background:var(--green);color:#000}
+.btn-secondary{background:var(--fill);color:var(--text)}
+.btn-ghost{background:var(--fill);color:var(--text)}
+.btn-r{background:var(--danger);color:#fff}
+.btn-w{background:var(--warn);color:#000}
+.btn-i{background:var(--info);color:#fff}
+.btn-full{width:100%}
+.btn-grid{display:grid;gap:8px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.g3 .btn{padding:10px 4px;font-size:14px}
+.badge{display:inline-block;padding:3px 10px;border-radius:20px;font-size:12px;font-weight:600}
+.b-ok{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.b-warn{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.b-danger{background:color-mix(in srgb,var(--danger) 18%,transparent);color:var(--danger)}
+.b-info{background:color-mix(in srgb,var(--info) 18%,transparent);color:var(--info)}
+.b-dim{background:var(--fill);color:var(--text-muted)}
+.status-row{display:flex;align-items:center;justify-content:space-between;padding:11px 2px;font-size:16px;min-height:44px}
+.status-row+.status-row{border-top:.5px solid var(--border)}
+.log-list{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.log-item{display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:8px;font-size:13px;gap:8px}
+.log-item.li-ok{background:color-mix(in srgb,var(--green) 9%,transparent)}
+.log-item.li-warn{background:color-mix(in srgb,var(--warn) 9%,transparent)}
+.log-item.li-err{background:color-mix(in srgb,var(--danger) 9%,transparent)}
+.log-item.li-auto{background:color-mix(in srgb,var(--purple) 9%,transparent)}
+.log-item.li-esp{background:color-mix(in srgb,var(--info) 9%,transparent)}
+.log-t{font-variant-numeric:tabular-nums;font-size:12px;color:var(--text-muted);flex-shrink:0}
+.crow{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:12px;min-height:52px}
+.crow+.crow{border-top:.5px solid var(--border)}
+.crow-lbl{min-width:0}
+.crow-name{font-size:17px;font-weight:500}
+.crow-hint{font-size:13px;color:var(--text-muted);margin-top:2px}
+.soil-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.soil-card{background:var(--surface2);border-radius:12px;padding:12px;transition:box-shadow .3s}
+.soil-card.dry{box-shadow:inset 0 0 0 1.5px var(--warn)}
+.soil-card.watering{box-shadow:inset 0 0 0 1.5px var(--info);animation:waterPulse 1.2s infinite}
+@keyframes waterPulse{0%,100%{opacity:1}50%{opacity:.7}}
+.cam-main{position:relative;width:100%;aspect-ratio:16/10;background:#000;border-radius:12px;overflow:hidden;margin-bottom:10px}
+.cam-main-ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--text-muted);font-size:14px;gap:6px}
+.cam-tag{background:rgba(0,0,0,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:600}
+.cam-rec{color:var(--danger);font-size:12px;font-weight:700;animation:pulse 1s infinite}
+.cam-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
+.cam-thumb{position:relative;aspect-ratio:1;background:#000;border-radius:10px;overflow:hidden;cursor:pointer;box-shadow:inset 0 0 0 2px transparent}
+.cam-thumb.sel{box-shadow:0 0 0 2px var(--green)}
+.cam-ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;color:var(--text-muted);gap:3px}
+.ci{font-size:22px}
+.cam-ov{position:absolute;bottom:3px;left:3px;right:3px}
+.cam-ov .cam-tag{font-size:10px;padding:2px 5px}
+.url-row{display:flex;gap:8px}
+.url-inp,.modal-inp{flex:1;min-width:0;padding:11px 12px;border-radius:var(--radius-sm);background:var(--fill);border:none;color:var(--text);font-size:16px;font-family:var(--mono);outline:none}
+.set-label{font-size:13px;color:var(--text-muted);margin-bottom:6px}
+.photo-result{display:flex;flex-direction:column}
+.photo-row,.sr{display:flex;justify-content:space-between;padding:10px 2px;font-size:15px;min-height:42px;align-items:center}
+.photo-row+.photo-row,.sr+.sr{border-top:.5px solid var(--border)}
+.photo-val,.sr-t{font-variant-numeric:tabular-nums;font-weight:600;color:var(--green)}
+#led-schedule{margin-top:10px;border-top:.5px solid var(--border)}
+.set-row{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:12px;min-height:52px}
+.set-row+.set-row{border-top:.5px solid var(--border)}
+.set-name{font-size:16px;font-weight:500}
+.set-sub{font-size:13px;color:var(--text-muted);margin-top:1px}
+.num-ctrl{display:flex;align-items:center;gap:6px;flex-shrink:0;font-size:15px;color:var(--text-muted)}
+.num-ctrl button{width:36px;height:36px;border-radius:50%;background:var(--fill);font-size:20px;font-weight:500;color:var(--text);display:flex;align-items:center;justify-content:center}
+.num-ctrl button:active{opacity:.5}
+.num-val{font-weight:600;color:var(--text);min-width:34px;text-align:center;font-size:17px;font-variant-numeric:tabular-nums}
+.crop-preset-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.crop-preset-card{background:var(--surface2);border-radius:12px;padding:12px;cursor:pointer;box-shadow:inset 0 0 0 1.5px transparent;transition:all .2s}
+.crop-preset-card:active{transform:scale(.97)}
+.crop-preset-card.active{box-shadow:inset 0 0 0 2px var(--green);background:color-mix(in srgb,var(--green) 10%,var(--surface2))}
+.cp-icon{font-size:28px;margin-bottom:4px}
+.cp-name{font-size:15px;font-weight:600;margin-bottom:2px}
+.cp-desc{font-size:12px;color:var(--text-muted);margin-bottom:6px}
+.cp-info{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--text-muted)}
+.esp-code-block{margin-top:12px;background:#0b0b0c;border-radius:12px;overflow:hidden}
+.esp-code-title{font-size:12px;padding:10px 12px;background:#1a1a1c;color:rgba(235,235,245,.6)}
+.esp-code-content{padding:12px;font-family:var(--mono);font-size:12px;line-height:1.6;color:#b0b0b5;overflow-x:auto;max-height:300px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+
+/* --- Список «Ещё» --- */
+.list{background:var(--surface);border-radius:var(--radius);overflow:hidden}
+.list-row{display:flex;align-items:center;gap:12px;width:100%;padding:10px 16px;min-height:56px;text-align:left;font-size:17px;position:relative}
+.list-row+.list-row::before{content:'';position:absolute;top:0;left:58px;right:0;height:.5px;background:var(--border)}
+.list-row:active{background:var(--fill)}
+.li-ic{width:30px;height:30px;border-radius:7px;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0}
+.li-t{flex:1}
+.li-v{font-size:15px;color:var(--text-muted)}
+.chev{color:var(--dim);font-size:24px;line-height:1}
+.foot{margin-top:10px;font-size:13px;color:var(--text-muted);text-align:center}
+
+/* --- Шторка --- */
+.modal-bg{position:fixed;top:0;left:0;right:0;bottom:var(--kb,0px);background:rgba(0,0,0,.45);z-index:100;display:flex;align-items:flex-end;justify-content:center;animation:bgIn .25s}
+@keyframes bgIn{from{opacity:0}to{opacity:1}}
+.modal-bg.hidden{display:none}
+.modal{background:var(--surface);border-radius:20px 20px 0 0;padding:8px 20px calc(20px + env(safe-area-inset-bottom));width:100%;max-width:560px;animation:sheetUp .35s cubic-bezier(.32,.72,0,1)}
+.modal::before{content:'';display:block;width:36px;height:5px;border-radius:3px;background:var(--dim);margin:0 auto 16px}
+@keyframes sheetUp{from{transform:translateY(100%)}to{transform:none}}
+.modal-title{font-size:20px;font-weight:700;margin-bottom:6px}
+.modal-desc{font-size:15px;color:var(--text-muted);margin-bottom:6px}
+.modal-hint{font-size:13px;color:var(--text-muted);margin-bottom:4px}
+.modal-hint code{background:var(--fill);padding:2px 6px;border-radius:5px;font-family:var(--mono)}
+.modal-inp{width:100%;margin:10px 0}
+.modal-inp:focus{box-shadow:0 0 0 2px var(--info)}
+.modal-row{display:flex;gap:10px;margin-top:16px}
+
+/* --- Таб-бар --- */
+.nav{position:fixed;bottom:0;left:0;right:0;z-index:30;display:flex;justify-content:center;background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);box-shadow:0 -.5px 0 var(--border);padding:0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.nb{flex:1;max-width:120px;height:49px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10px;font-weight:500;color:var(--text-muted);transition:color .15s}
+.nb svg{width:26px;height:26px}
+.nb:active{opacity:.5}
+.nb.active{color:var(--green)}
+
+.toast{position:fixed;bottom:calc(49px + env(safe-area-inset-bottom) + 14px);left:50%;transform:translateX(-50%) translateY(20px);background:var(--bar);-webkit-backdrop-filter:saturate(180%) blur(22px);backdrop-filter:saturate(180%) blur(22px);color:var(--text);padding:11px 20px;border-radius:999px;font-size:15px;font-weight:500;z-index:50;opacity:0;transition:all .3s ease;pointer-events:none;max-width:calc(100% - 32px);text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.sp{width:100%;height:28px;margin-top:6px;display:block}
+::-webkit-scrollbar{display:none}
+</style>
+</head>
+<body>
+
+<div class="modal-bg hidden" id="modal-esp" onclick="if(event.target===this)closeEspModal()">
+  <div class="modal" role="dialog" aria-label="Подключение ESP32">
+    <div class="modal-title">📡 Подключение ESP32</div>
+    <div class="modal-desc">Введите IP-адрес ESP32 в локальной сети</div>
+    <div class="modal-hint">Пример: <code>192.168.1.105</code></div>
+    <input class="modal-inp" id="esp-ip-input" placeholder="192.168.1.105" type="text" inputmode="decimal" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="go"/>
+    <div class="modal-hint">💡 ESP32 и iPhone должны быть в одной Wi-Fi сети</div>
+    <div class="modal-row">
+      <button class="btn btn-ghost btn-full" onclick="closeEspModal()">Симуляция</button>
+      <button class="btn btn-g btn-full" onclick="saveEspIp()">Подключить</button>
+    </div>
+  </div>
+</div>
+
+<header class="navbar" id="navbar">
+  <div class="nav-row">
+    <button class="nav-back" id="nav-back" onclick="goBack()" aria-label="Назад"><svg viewBox="0 0 12 20"><path d="M10 2L2 10l8 8"/></svg><span>Ещё</span></button>
+    <div class="nav-title" id="nav-title">Теплица</div>
+    <button class="nav-act" onclick="toggleAlarmPanel()" aria-label="Аварии"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><span class="alarm-count" id="alarm-count">0</span></button>
+  </div>
+</header>
+
+<div class="alarm-panel" id="alarm-panel">
+    <div class="alarm-panel-head">
+      <span>🚨 АВАРИИ И ПРЕДУПРЕЖДЕНИЯ</span>
+      <button class="alarm-dismiss" onclick="dismissAllAlarms()">Снять все</button>
+    </div>
+    <div id="alarm-list"></div>
+  </div>
+
+<div class="wrap">
+  <div class="large-title">
+    <h1 id="large-title">Теплица</h1>
+    <div class="lt-sub" id="lt-sub"><span class="pulse-dot"></span><span class="t" id="hdr-time">--:--:--</span><span id="hdr-date">-- --- ----</span></div>
+  </div>
+
+  <!-- ГЛАВНАЯ -->
+  <div class="page active" id="page-dashboard">
+<div class="esp-bar disconnected" id="esp-bar">
+    <div class="esp-status-dot"></div>
+    <div class="esp-info">
+      <div class="esp-label" id="esp-label">ESP32 не подключён</div>
+      <div class="esp-sub" id="esp-sub">Нажмите «Настроить» для подключения</div>
+    </div>
+    <button class="esp-btn" id="esp-retry-btn" onclick="retryEsp()" style="display:none">🔄 Повторить</button>
+    <button class="esp-btn" onclick="openEspModal()">Настроить</button>
+  </div>
+
+  <div class="outdoor-weather" id="outdoor-weather">
+    <div class="outdoor-icon" id="ow-icon">🌤</div>
+    <div class="outdoor-info">
+      <div class="outdoor-temp" id="ow-temp">--°C</div>
+      <div class="outdoor-desc" id="ow-desc">Загрузка погоды...</div>
+      <div class="outdoor-updated" id="ow-updated"></div>
+    </div>
+    <div class="outdoor-details">
+      <span id="ow-hum">💧 --%</span>
+      <span id="ow-wind">💨 -- м/с</span>
+      <span id="ow-pres">📊 -- hPa</span>
+    </div>
+  </div>
+
+<div class="crop-mode-bar">
+    <div style="display:flex;align-items:center;gap:8px;flex:1;min-width:0">
+      <span id="crop-bar-icon" style="font-size:22px;flex-shrink:0">🍅</span>
+      <div style="min-width:0;overflow:hidden">
+        <div class="crop-mode-name" id="crop-bar-name">Томаты</div>
+        <div class="crop-mode-desc" id="crop-bar-desc">Теплолюбивая культура, высокая влажность</div>
+      </div>
+    </div>
+    <select class="crop-mode-select" id="crop-select" onchange="onCropPresetChange()">
+      <option value="tomato">🍅 Томаты</option><option value="cucumber">🥒 Огурцы</option>
+      <option value="pepper">🌶 Перцы</option><option value="eggplant">🍆 Баклажаны</option>
+      <option value="strawberry">🍓 Клубника</option><option value="lettuce">🥬 Салат</option>
+      <option value="radish">🟢 Редис</option><option value="onion">🧅 Лук зелёный</option>
+      <option value="basil">🌿 Базилик</option><option value="microgreens">🌱 Микрозелень</option>
+      <option value="greens">🥗 Зелень</option>
+    </select>
+  </div>
+
+  <div class="season-bar summer" id="season-bar">
+    <span class="season-bar-label" id="season-label">☀️ Режим: ЛЕТО</span>
+    <div class="season-toggle">
+      <button class="season-btn active summer" id="sbtn-summer" onclick="setSeason('summer')">ЛЕТО</button>
+      <button class="season-btn" id="sbtn-winter" onclick="setSeason('winter')">ЗИМА</button>
+    </div>
+  </div>
+
+  <div class="auto-bar">
+    <span>🤖 Авторежим</span>
+    <div style="display:flex;align-items:center;gap:8px">
+      <span class="auto-badge on" id="auto-badge">● ВКЛ</span>
+      <label class="tog"><input type="checkbox" id="tog-auto" checked onchange="toggleAuto()"/><span class="tog-track"></span></label>
+    </div>
+  </div>
+
+    <div class="card"><div class="card-head"><span class="card-title">ПОКАЗАТЕЛИ ТЕПЛИЦЫ</span><span class="badge b-dim" >● LIVE</span></div>
+      <div class="mg">
+        <div class="mbox" style="--mc:var(--green)"><div class="mval" id="db-temp">--<span class="munit">°C</span></div><div class="mlbl">🌡 ТЕМПЕРАТУРА</div><canvas class="sp" id="sp-temp"></canvas></div>
+        <div class="mbox" style="--mc:var(--info)"><div class="mval" id="db-hum">--<span class="munit">%</span></div><div class="mlbl">💧 ВЛАЖНОСТЬ</div><canvas class="sp" id="sp-hum"></canvas></div>
+        <div class="mbox" style="--mc:var(--warn)"><div class="mval" id="db-co2">--<span class="munit">ppm</span></div><div class="mlbl">🌿 CO₂</div><canvas class="sp" id="sp-co2"></canvas></div>
+        <div class="mbox" style="--mc:#ffd60a"><div class="mval" id="db-lux">--<span class="munit">lx</span></div><div class="mlbl">☀️ ОСВЕЩЕНИЕ</div><canvas class="sp" id="sp-lux"></canvas></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">РУЧНОЕ УПРАВЛЕНИЕ</span><span class="badge b-dim" >Перекрывает авто</span></div>
+      <div class="g3">
+        <button class="btn btn-ghost" id="qb-heater" onclick="manualToggle('heater')">🔥 Обогрев</button>
+        <button class="btn btn-ghost" id="qb-fan" onclick="manualToggle('fan')">💨 Вентил.</button>
+        <button class="btn btn-ghost" id="qb-humid" onclick="manualToggle('humidifier')">💧 Увлажн.</button>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">СОСТОЯНИЕ СИСТЕМ</span></div>
+      <div style="display:flex;flex-direction:column;gap:5px">
+        <div class="status-row"><span>🔥 Отопление</span><span class="badge b-dim" id="sys-heater">ВЫКЛ</span></div>
+        <div class="status-row"><span>💨 Вентиляция</span><span class="badge b-dim" id="sys-fan">ВЫКЛ</span></div>
+        <div class="status-row"><span>💧 Увлажнение</span><span class="badge b-dim" id="sys-humid">ВЫКЛ</span></div>
+        <div class="status-row"><span>💡 Освещение</span><span class="badge b-ok" id="sys-light">ДЕНЬ</span></div>
+        <div class="status-row"><span>🪣 Бак воды</span><span class="badge b-dim" id="sys-water">--%</span></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">СОБЫТИЯ</span><button class="btn btn-ghost btn-sm" onclick="clearLogs()">Очистить</button></div>
+      <div class="log-list" id="log-list"><div style="text-align:center;color:var(--text-muted);font-size:14px;padding:10px">Нет событий</div></div>
+    </div>
+  </div>
+
+  <!-- ДАТЧИКИ -->
+  <div class="page" id="page-sensors">
+    <div class="card"><div class="card-head"><span class="card-title">ВОЗДУХ И ПОЧВА</span><span class="badge b-dim" id="sensor-src-badge" >SIM</span></div>
+      <div class="mg">
+        <div class="mbox" style="--mc:var(--green)"><div class="mval" id="s-ta">--<span class="munit">°C</span></div><div class="mlbl">ТЕМП. ВОЗДУХ</div><div class="mlbl" style="opacity:.55;margin-top:1px">DHT22</div></div>
+        <div class="mbox" style="--mc:var(--info)"><div class="mval" id="s-hu">--<span class="munit">%</span></div><div class="mlbl">ВЛАЖНОСТЬ</div><div class="mlbl" style="opacity:.55;margin-top:1px">DHT22</div></div>
+        <div class="mbox" style="--mc:var(--purple)"><div class="mval" id="s-ts">--<span class="munit">°C</span></div><div class="mlbl">ТЕМП. ПОЧВА</div><div class="mlbl" style="opacity:.55;margin-top:1px">DS18B20</div></div>
+        <div class="mbox" style="--mc:var(--dim)"><div class="mval" id="s-pr">--<span class="munit">hPa</span></div><div class="mlbl">ДАВЛЕНИЕ</div><div class="mlbl" style="opacity:.55;margin-top:1px">BMP280</div></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">СРЕДА</span></div>
+      <div class="mg">
+        <div class="mbox" style="--mc:var(--warn)"><div class="mval" id="s-co">--<span class="munit">ppm</span></div><div class="mlbl">CO₂ · MH-Z19B</div><div class="prog"><div class="pf" id="s-co-b" style="background:var(--warn)"></div></div></div>
+        <div class="mbox" style="--mc:#ffd60a"><div class="mval" id="s-lx">--<span class="munit">lx</span></div><div class="mlbl">СВЕТ · BH1750</div><div class="prog"><div class="pf" id="s-lx-b" style="background:#fbbf24"></div></div></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">УРОВЕНЬ ВОДЫ</span></div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div><div style="display:flex;justify-content:space-between;font-size:16px;margin-bottom:4px"><span>🪣 Бак полива</span><span class="badge b-ok" id="wl1">--%</span></div><div class="prog" style="height:8px"><div class="pf" id="wl1b" style="background:var(--info)"></div></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:16px;margin-bottom:4px"><span>💎 Конденсат</span><span class="badge b-dim" id="wl2">--%</span></div><div class="prog" style="height:8px"><div class="pf" id="wl2b" style="background:var(--purple)"></div></div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- КЛИМАТ -->
+  <div class="page" id="page-climate">
+    <div class="card"><div class="card-head"><span class="card-title">ЦЕЛЕВЫЕ ЗНАЧЕНИЯ</span><span class="badge b-dim" id="clim-season-lbl">ЛЕТО</span></div>
+      <div class="mg">
+        <div class="mbox" style="--mc:var(--green)"><div class="mval" id="clim-ttarget">22<span class="munit">°C</span></div><div class="mlbl">ЦЕЛЬ ТЕМП.</div></div>
+        <div class="mbox" style="--mc:var(--info)"><div class="mval" id="clim-htarget">70<span class="munit">%</span></div><div class="mlbl">ЦЕЛЬ ВЛАЖН.</div></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">ВЕНТИЛЯЦИЯ</span><span class="badge b-warn" id="vent-mode-badge">ЛЕТО</span></div>
+      <div class="crow"><div class="crow-lbl"><div class="crow-name">💨 Вентилятор</div><div class="crow-hint" id="fan-hint">Вкл при &gt;28°C, Выкл при &lt;25°C</div><div class="crow-hint" id="vent-mode-hint">Забор свежего воздуха с улицы</div></div><label class="tog"><input type="checkbox" id="tog-fan" onchange="manualToggle('fan')"/><span class="tog-track"></span></label></div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">ОТОПЛЕНИЕ</span></div>
+      <div class="crow"><div class="crow-lbl"><div class="crow-name">🔥 Конвектор 2 кВт</div><div class="crow-hint" id="heat-hint">Вкл при &lt;18°C, Выкл при &gt;24°C</div></div><label class="tog"><input type="checkbox" id="tog-heater" onchange="manualToggle('heater')"/><span class="tog-track"></span></label></div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">УВЛАЖНЕНИЕ</span></div>
+      <div class="crow"><div class="crow-lbl"><div class="crow-name">💧 Увлажнители ×2</div><div class="crow-hint" id="humid-hint">Вкл при &lt;65%, Выкл при &gt;80%</div></div><label class="tog"><input type="checkbox" id="tog-humid" onchange="manualToggle('humidifier')"/><span class="tog-track"></span></label></div>
+    </div>
+  </div>
+
+  <!-- ПОЛИВ -->
+  <div class="page" id="page-irrigation">
+    <div class="card"><div class="card-head"><span class="card-title">ВЛАЖНОСТЬ ПОЧВЫ</span><button class="btn btn-i btn-sm" onclick="waterAll()">💦 Полить всё</button></div><div class="soil-grid" id="soil-grid"></div></div>
+    <div class="card"><div class="card-head"><span class="card-title">БАК ПОЛИВА</span></div><div style="display:flex;align-items:center;gap:12px"><div style="flex:1"><div class="prog" style="height:10px"><div class="pf" id="irr-wl" style="background:var(--info)"></div></div><div style="font-size:13px;color:var(--text-muted);margin-top:4px">Уровень воды</div></div><span class="badge b-ok" id="irr-wlb">--%</span></div></div>
+  </div>
+
+  <!-- ОСВЕЩЕНИЕ -->
+  <div class="page" id="page-lighting">
+    <div class="card"><div class="card-head"><span class="card-title">ТЕКУЩЕЕ</span></div>
+      <div class="mg">
+        <div class="mbox" style="--mc:#ffd60a"><div class="mval" id="l-lux">--<span class="munit">lx</span></div><div class="mlbl">ОСВЕЩЁННОСТЬ</div></div>
+        <div class="mbox" style="--mc:var(--green)"><div class="mval" id="l-photo">--<span class="munit">ч</span></div><div class="mlbl">СВЕТОВОЙ ДЕНЬ</div></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">РЕГИОН И КУЛЬТУРА</span></div>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div><div class="set-label">РЕГИОН</div><select class="sel" id="region-sel" onchange="onRegionChange()"><option value="gidighici" selected>Гидигич, Молдова (47.1°N)</option><option value="chisinau">Кишинёв, Молдова (47.0°N)</option><option value="moscow">Москва (55.7°N)</option><option value="spb">Санкт-Петербург (59.9°N)</option><option value="krasnodar">Краснодар (45.0°N)</option><option value="sochi">Сочи (43.6°N)</option><option value="minsk">Минск (53.9°N)</option><option value="kyiv">Киев (50.5°N)</option><option value="almaty">Алматы (43.3°N)</option></select></div>
+        <div><div class="set-label">КУЛЬТУРА</div><select class="sel" id="crop-sel" onchange="onCropChange()"><option value="tomato">🍅 Томаты (14–16 ч)</option><option value="cucumber">🥒 Огурцы (12–14 ч)</option><option value="pepper">🌶 Перцы (14–16 ч)</option><option value="eggplant">🍆 Баклажаны (14–16 ч)</option><option value="strawberry">🍓 Клубника (8–12 ч)</option><option value="lettuce">🥬 Салат (12–14 ч)</option><option value="radish">🟢 Редис (12–14 ч)</option><option value="onion">🧅 Лук зелёный (12–14 ч)</option><option value="basil">🌿 Базилик (14–16 ч)</option><option value="microgreens">🌱 Микрозелень (14–16 ч)</option><option value="greens">🥗 Зелень (12–16 ч)</option></select></div>
+      </div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">РАСЧЁТ ФОТОПЕРИОДА</span></div>
+      <div class="photo-result">
+        <div class="photo-row"><span>📍 Регион</span><span class="photo-val" id="pr-region">--</span></div>
+        <div class="photo-row"><span>🌅 Восход</span><span class="photo-val" id="pr-rise">--:--</span></div>
+        <div class="photo-row"><span>🌇 Закат</span><span class="photo-val" id="pr-set">--:--</span></div>
+        <div class="photo-row"><span>☀️ Световой день</span><span class="photo-val" id="pr-natural">-- ч</span></div>
+        <div class="photo-row"><span>🌱 Нужно культуре</span><span class="photo-val" id="pr-need">-- ч</span></div>
+        <div class="photo-row"><span>💡 Досветка LED</span><span class="photo-val" id="pr-supp">-- ч</span></div>
+      </div>
+      <div id="led-schedule"></div>
+    </div>
+  </div>
+
+  <!-- КАМЕРЫ -->
+  <div class="page" id="page-cameras">
+    <div class="card"><div class="card-head"><span class="card-title">ВИДЕОНАБЛЮДЕНИЕ</span><span class="cam-rec">REC</span></div>
+      <div class="cam-main">
+        <img id="cm-img" src="" alt="" style="display:none;width:100%;height:100%;object-fit:cover"/>
+        <div class="cam-main-ph" id="cm-ph"><span class="ci">📷</span><span>Камера не подключена</span></div>
+        <div style="position:absolute;top:7px;left:7px;right:7px;display:flex;justify-content:space-between;pointer-events:none"><span class="cam-tag" id="cm-label">CAM 1 — Вход</span><span class="cam-tag" id="cm-time">--:--:--</span></div>
+      </div>
+      <div class="cam-grid" id="cam-thumbs"></div>
+      <div id="cam-settings"></div>
+    </div>
+  </div>
+
+  <!-- ЕЩЁ -->
+  <div class="page" id="page-more">
+    <div class="list">
+      <button class="list-row" onclick="switchTab('sensors')"><span class="li-ic" style="background:var(--green)">🌡</span><span class="li-t">Датчики</span><span class="chev">›</span></button>
+      <button class="list-row" onclick="switchTab('lighting')"><span class="li-ic" style="background:#ffd60a">💡</span><span class="li-t">Освещение</span><span class="chev">›</span></button>
+      <button class="list-row" onclick="switchTab('settings')"><span class="li-ic" style="background:#8e8e93">⚙️</span><span class="li-t">Настройки</span><span class="chev">›</span></button>
+    </div>
+    <div class="foot">Умная Теплица v5.2 iOS</div>
+  </div>
+
+  <!-- НАСТРОЙКИ -->
+  <div class="page" id="page-settings">
+    <div class="card"><div class="card-head"><span class="card-title">📡 ESP32 ПОДКЛЮЧЕНИЕ</span></div>
+      <div class="set-row"><div><div class="set-name">IP-адрес ESP32</div><div class="set-sub" id="esp-ip-display">Не задан — режим симуляции</div></div><button class="btn btn-g btn-sm" style="flex-shrink:0" onclick="openEspModal()">Изменить</button></div>
+      <div class="set-row"><div><div class="set-name">Интервал опроса</div><div class="set-sub">Как часто читать датчик</div></div><div class="num-ctrl"><button onclick="adj('pollInterval',-1)">−</button><span class="num-val" id="sv-pollInterval">3</span>с<button onclick="adj('pollInterval',+1)">+</button></div></div>
+      <div class="esp-code-block"><div class="esp-code-title">📋 КОД ДЛЯ ESP32 (Arduino IDE):</div><div class="esp-code-content" id="esp-code-hint"></div></div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">🌱 РЕЖИМЫ КУЛЬТУР</span></div><div style="font-size:13px;color:var(--text-muted);margin-bottom:10px">Выберите культуру — все пороги установятся автоматически</div><div class="crop-preset-grid" id="crop-preset-grid"></div></div>
+    <div class="card"><div class="card-head"><span class="card-title">⚙️ КЛИМАТ — ПОРОГИ</span></div>
+      <div class="set-row"><div><div class="set-name">🔥 Обогрев ВКЛ</div></div><div class="num-ctrl"><button onclick="adj('heaterOn',-1)">−</button><span class="num-val" id="sv-heaterOn">18</span>°C<button onclick="adj('heaterOn',+1)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">🔥 Обогрев ВЫКЛ</div></div><div class="num-ctrl"><button onclick="adj('heaterOff',-1)">−</button><span class="num-val" id="sv-heaterOff">24</span>°C<button onclick="adj('heaterOff',+1)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">💨 Вентилятор ВКЛ</div></div><div class="num-ctrl"><button onclick="adj('fanOn',-1)">−</button><span class="num-val" id="sv-fanOn">28</span>°C<button onclick="adj('fanOn',+1)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">💧 Увлажнитель ВКЛ</div></div><div class="num-ctrl"><button onclick="adj('humidOn',-1)">−</button><span class="num-val" id="sv-humidOn">65</span>%<button onclick="adj('humidOn',+1)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">💧 Увлажнитель ВЫКЛ</div></div><div class="num-ctrl"><button onclick="adj('humidOff',-1)">−</button><span class="num-val" id="sv-humidOff">80</span>%<button onclick="adj('humidOff',+1)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">🌿 CO₂ Порог</div></div><div class="num-ctrl"><button onclick="adj('co2Alert',-50)">−</button><span class="num-val" id="sv-co2Alert">1500</span><button onclick="adj('co2Alert',+50)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">🌱 Влажность почвы мин.</div></div><div class="num-ctrl"><button onclick="adj('soilMin',-5)">−</button><span class="num-val" id="sv-soilMin">55</span>%<button onclick="adj('soilMin',+5)">+</button></div></div>
+      <div class="set-row"><div><div class="set-name">💦 Длительность полива</div></div><div class="num-ctrl"><button onclick="adj('waterSec',-5)">−</button><span class="num-val" id="sv-waterSec">45</span>с<button onclick="adj('waterSec',+5)">+</button></div></div>
+    </div>
+    <div class="card"><div class="card-head"><span class="card-title">⚙️ СИСТЕМА</span></div><div class="g2"><button class="btn btn-r" onclick="clearAlarms()">🗑 Очист. аларм</button><button class="btn btn-ghost" onclick="resetSettings()">↺ Сброс настр.</button></div><div style="margin-top:12px;font-size:13px;color:var(--text-muted);text-align:center">Умная Теплица v5.2 iOS · ESP32 + DHT22 + DS18B20 + BMP280</div></div>
+  </div>
+</div>
+
+<nav class="nav">
+  <button class="nb active" id="nav-dashboard" onclick="switchTab('dashboard')"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Главная</button>
+  <button class="nb" id="nav-climate" onclick="switchTab('climate')"><svg viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0z"/></svg>Климат</button>
+  <button class="nb" id="nav-irrigation" onclick="switchTab('irrigation')"><svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>Полив</button>
+  <button class="nb" id="nav-cameras" onclick="switchTab('cameras')"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 1 2-2h2l1.5-2h7L17 6h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><circle cx="12" cy="13" r="3.5"/></svg>Камеры</button>
+  <button class="nb" id="nav-more" onclick="switchTab('more')"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.3"/><circle cx="12" cy="12" r="1.3"/><circle cx="19" cy="12" r="1.3"/></svg>Ещё</button>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script>
+// ================================================
+// УМНАЯ ТЕПЛИЦА v5.2 iOS — ВСЁ В ОДНОМ ФАЙЛЕ
+// Работает без сервера, просто двойной клик!
+// ================================================
+(function(){
+'use strict';
+
+// ═══════════════ УТИЛИТЫ ═══════════════
+const rnd=(a,b)=>a+Math.random()*(b-a);
+const rndn=(v,d)=>Math.round(v*Math.pow(10,d))/Math.pow(10,d);
+const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
+const pad=n=>String(n).padStart(2,'0');
+const el=id=>document.getElementById(id);
+const setH=(id,h)=>{const e=el(id);if(e)e.innerHTML=h;};
+const setT=(id,t)=>{const e=el(id);if(e)e.textContent=t;};
+const setW=(id,p)=>{const e=el(id);if(e)e.style.width=Math.round(clamp(p,0,100))+'%';};
+
+// ═══════════════ КОНФИГУРАЦИЯ ═══════════════
+const REGIONS={gidighici:{name:'Гидигич',lat:47.07,lon:28.82},chisinau:{name:'Кишинёв',lat:47.01,lon:28.86},moscow:{name:'Москва',lat:55.75,lon:37.62},spb:{name:'Санкт-Петербург',lat:59.95,lon:30.32},krasnodar:{name:'Краснодар',lat:45.03,lon:38.97},sochi:{name:'Сочи',lat:43.58,lon:39.72},minsk:{name:'Минск',lat:53.90,lon:27.57},kyiv:{name:'Киев',lat:50.45,lon:30.52},almaty:{name:'Алматы',lat:43.26,lon:76.95}};
+const CROPS={tomato:{name:'Томаты',min:14,max:16},cucumber:{name:'Огурцы',min:12,max:14},pepper:{name:'Перцы',min:14,max:16},eggplant:{name:'Баклажаны',min:14,max:16},strawberry:{name:'Клубника',min:8,max:12},lettuce:{name:'Салат',min:12,max:14},radish:{name:'Редис',min:12,max:14},onion:{name:'Лук зелёный',min:12,max:14},basil:{name:'Базилик',min:14,max:16},microgreens:{name:'Микрозелень',min:14,max:16},greens:{name:'Зелень',min:12,max:16}};
+const CROP_PRESETS={tomato:{name:'🍅 Томаты',icon:'🍅',heaterOn:18,heaterOff:24,fanOn:28,fanOff:25,humidOn:65,humidOff:80,co2Alert:1500,soilMin:55,waterSec:45,desc:'Теплолюбивая, высокая влажность'},cucumber:{name:'🥒 Огурцы',icon:'🥒',heaterOn:20,heaterOff:26,fanOn:27,fanOff:24,humidOn:75,humidOff:90,co2Alert:1200,soilMin:60,waterSec:60,desc:'Высокая влажность, обильный полив'},pepper:{name:'🌶 Перцы',icon:'🌶',heaterOn:19,heaterOff:25,fanOn:29,fanOff:26,humidOn:60,humidOff:75,co2Alert:1400,soilMin:50,waterSec:40,desc:'Как томаты, чуть суше'},eggplant:{name:'🍆 Баклажаны',icon:'🍆',heaterOn:20,heaterOff:27,fanOn:30,fanOff:26,humidOn:65,humidOff:80,co2Alert:1300,soilMin:55,waterSec:50,desc:'Теплолюбивые, умеренный полив'},strawberry:{name:'🍓 Клубника',icon:'🍓',heaterOn:14,heaterOff:22,fanOn:26,fanOff:22,humidOn:70,humidOff:85,co2Alert:1000,soilMin:45,waterSec:35,desc:'Прохладнее, капельный полив'},lettuce:{name:'🥬 Салат',icon:'🥬',heaterOn:14,heaterOff:21,fanOn:25,fanOff:21,humidOn:60,humidOff:75,co2Alert:1000,soilMin:50,waterSec:30,desc:'Прохладная, короткий день'},radish:{name:'🟢 Редис',icon:'🟢',heaterOn:13,heaterOff:20,fanOn:24,fanOff:20,humidOn:65,humidOff:80,co2Alert:900,soilMin:55,waterSec:40,desc:'Холодостойкий, быстрый цикл'},onion:{name:'🧅 Лук зелёный',icon:'🧅',heaterOn:14,heaterOff:22,fanOn:26,fanOff:22,humidOn:60,humidOff:75,co2Alert:1000,soilMin:50,waterSec:35,desc:'Неприхотлив'},basil:{name:'🌿 Базилик',icon:'🌿',heaterOn:20,heaterOff:27,fanOn:29,fanOff:25,humidOn:65,humidOff:80,co2Alert:1400,soilMin:55,waterSec:45,desc:'Тепло и много света'},microgreens:{name:'🌱 Микрозелень',icon:'🌱',heaterOn:18,heaterOff:24,fanOn:26,fanOff:22,humidOn:70,humidOff:85,co2Alert:1100,soilMin:60,waterSec:20,desc:'Высокая влажность, частый полив'},greens:{name:'🥗 Зелень',icon:'🥗',heaterOn:16,heaterOff:23,fanOn:27,fanOff:23,humidOn:65,humidOff:80,co2Alert:1200,soilMin:50,waterSec:40,desc:'Универсальный режим'}};
+const RU_MONTHS=['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
+const RU_DAYS=['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
+const WEATHER_API_KEY='ecff0695fb86204bc7154641eb257cad';
+
+// ═══════════════ СОСТОЯНИЕ ═══════════════
+const state={
+  tempAir:24.5,tempSoil:19.2,humidity:65,co2:680,lux:45000,pressure:1013,
+  soil:[62,58,71,45],waterLvl:78,condensate:45,
+  heater:false,fan:false,humidifier:false,
+  pumps:[false,false,false,false],pumpTimers:[null,null,null,null],
+  hist:{temp:[],hum:[],co2:[],lux:[]},
+  alarms:[],alarmIdSet:{},
+  cameras:[{name:'CAM 1',label:'Вход',url:''},{name:'CAM 2',label:'Грядки',url:''},{name:'CAM 3',label:'Клапаны',url:''},{name:'CAM 4',label:'Бак',url:''}],
+  selCam:0,
+  cfg:{heaterOn:18,heaterOff:24,fanOn:28,fanOff:25,humidOn:65,humidOff:80,co2Alert:1500,soilMin:55,waterSec:45,season:'summer',autoMode:true,region:'gidighici',crop:'tomato',pollInterval:3,notifyAlarms:true,notifyWarns:true,vibrate:true},
+  logs:[],outdoor:null,
+  espIP:localStorage.getItem('esp32_ip')||'',
+  espConnected:false,espFailCount:0,espInterval:null,
+};
+// Загружаем сохранённые настройки
+try{const saved=JSON.parse(localStorage.getItem('teplitsa_cfg')||'{}');Object.assign(state.cfg,saved);}catch(e){}
+
+// ═══════════════ АВТОМАТИКА ═══════════════
+let _alarmOpen=false;
+const manualOverride={};
+const _throttle={};
+function autoRun(){
+  if(!state.cfg.autoMode)return;
+  const s=state,c=s.cfg;
+  if(s.tempAir<c.heaterOn&&!s.heater){s.heater=true;_tlog('h_on','🤖 Авто: Обогрев ВКЛ ('+s.tempAir+'°C < '+c.heaterOn+'°C)',60000);}
+  else if(s.tempAir>c.heaterOff&&s.heater&&!manualOverride.heater){s.heater=false;addLog('🤖 Авто: Обогрев ВЫКЛ ('+s.tempAir+'°C > '+c.heaterOff+'°C)','auto');}
+  if(s.tempAir>c.fanOn&&!s.fan){s.fan=true;addLog('🤖 Авто: Вентилятор ВКЛ ('+s.tempAir+'°C)','auto');}
+  else if(s.tempAir<c.fanOff&&s.fan&&!manualOverride.fan){s.fan=false;addLog('🤖 Авто: Вентилятор ВЫКЛ','auto');}
+  if(s.humidity<c.humidOn&&!s.humidifier){s.humidifier=true;_tlog('hm_on','🤖 Авто: Увлажнитель ВКЛ ('+s.humidity+'%)',60000);}
+  else if(s.humidity>c.humidOff&&s.humidifier&&!manualOverride.humidifier){s.humidifier=false;addLog('🤖 Авто: Увлажнитель ВЫКЛ ('+s.humidity+'%)','auto');}
+  s.soil.forEach((v,i)=>{if(v<c.soilMin&&!s.pumps[i])startPump(i,true);});
+}
+function _tlog(key,msg,ms){const now=Date.now();if(!_throttle[key]||now-_throttle[key]>ms){addLog(msg,'auto');_throttle[key]=now;}}
+function startPump(i,isAuto){
+  if(state.pumps[i])return;
+  state.pumps[i]=true;
+  addLog('💦 Полив Грядка '+(i+1)+(isAuto?' (авто)':' (ручной)'),'ok');
+  if(state.pumpTimers[i])clearTimeout(state.pumpTimers[i]);
+  state.pumpTimers[i]=setTimeout(()=>{state.pumps[i]=false;addLog('💦 Полив Грядка '+(i+1)+' завершён','ok');updateUI();},state.cfg.waterSec*1000);
+  updateUI();
+}
+function stopPump(i){
+  if(!state.pumps[i])return;
+  haptic();
+  state.pumps[i]=false;
+  if(state.pumpTimers[i]){clearTimeout(state.pumpTimers[i]);state.pumpTimers[i]=null;}
+  addLog('💦 Полив Грядка '+(i+1)+' остановлен','warn');
+  toast('⏹ Полив Грядка '+(i+1)+' остановлен');
+  updateUI();
+}
+function manualToggle(dev){
+  haptic();
+  state[dev]=!state[dev];
+  manualOverride[dev]=state[dev];
+  const names={heater:'🔥 Обогрев',fan:'💨 Вентилятор',humidifier:'💧 Увлажнитель'};
+  addLog(names[dev]+' '+(state[dev]?'ВКЛ (ручной)':'ВЫКЛ (ручной)'),state[dev]?'ok':'warn');
+  toast(names[dev]+' '+(state[dev]?'включён':'выключен'));
+  updateUI();
+}
+function waterAll(){haptic();for(let i=0;i<4;i++)if(!state.pumps[i])startPumpManual(i);toast('💦 Полив всех грядок запущен');}
+function startPumpManual(i){if(state.pumps[i])return;haptic();startPump(i,false);toast('💦 Полив Грядка '+(i+1)+' запущен');}
+
+// ═══════════════ АВАРИИ ═══════════════
+function addAlarm(id,text,sev){
+  if(state.alarmIdSet[id])return;
+  state.alarmIdSet[id]=true;
+  state.alarms.unshift({id,text,sev,ts:new Date()});
+  addLog('🚨 '+text,'err');
+  if(state.cfg.vibrate)haptic();
+  updateAlarmUI();
+}
+function clearAlarm(id){if(!state.alarmIdSet[id])return;state.alarmIdSet[id]=false;state.alarms=state.alarms.filter(a=>a.id!==id);updateAlarmUI();}
+function dismissAllAlarms(){state.alarms=[];state.alarmIdSet={};updateAlarmUI();}
+function checkAlarms(){
+  const s=state,c=s.cfg;
+  const chk=(id,cond,text,sev)=>cond?addAlarm(id,text,sev):clearAlarm(id);
+  chk('temp_hi',s.tempAir>38,'🔴 Перегрев: '+s.tempAir+'°C!','crit');
+  chk('temp_lo',s.tempAir<5,'🔴 Крит. низкая темп.: '+s.tempAir+'°C','crit');
+  chk('water_crit',s.waterLvl<8,'🔴 Бак пуст! '+s.waterLvl+'%','crit');
+  chk('pump_dry',s.pumps.some(Boolean)&&s.waterLvl<5,'🔴 Насос вхолостую! Бак пуст','crit');
+  if(c.notifyWarns){
+    chk('co2',s.co2>c.co2Alert,'🟡 CO₂ высокий: '+s.co2+' ppm (>'+c.co2Alert+')','warn');
+    chk('water_low',s.waterLvl<20&&s.waterLvl>=8,'🟡 Бак низкий: '+s.waterLvl+'%','warn');
+    chk('humid_lo',s.humidity<30,'🟡 Критически сухо: '+s.humidity+'%','warn');
+  }
+}
+
+// ═══════════════ ЛОГИ ═══════════════
+function addLog(text,type='ok'){
+  const n=new Date();
+  const t=pad(n.getHours())+':'+pad(n.getMinutes())+':'+pad(n.getSeconds());
+  state.logs.unshift({t,text,type});
+  if(state.logs.length>50)state.logs.pop();
+}
+
+// ═══════════════ СИМУЛЯЦИЯ ═══════════════
+function simulate(){
+  if(!state.espConnected){
+    state.tempAir=rndn(clamp(state.tempAir+rnd(-0.3,0.3),5,45),1);
+    state.humidity=clamp(Math.round(state.humidity+rnd(-1.5,1.5)),20,100);
+  }
+  state.co2=clamp(Math.round(state.co2+rnd(-20,20)),300,2500);
+  state.lux=clamp(Math.round(state.lux+rnd(-1000,1000)),0,100000);
+  state.soil[0]=clamp(Math.round(state.soil[0]+rnd(-1,1)),5,100);
+  state.soil[3]=clamp(Math.round(state.soil[3]+rnd(-1.5,1.5)),5,100);
+  const push=(a,v)=>{a.push(v);if(a.length>30)a.shift();};
+  push(state.hist.temp,state.tempAir);
+  push(state.hist.hum,state.humidity);
+  push(state.hist.co2,state.co2);
+  push(state.hist.lux,state.lux);
+}
+
+// ═══════════════ ПОГОДА ═══════════════
+async function fetchWeather(){
+  const reg=REGIONS[state.cfg.region];if(!reg)return;
+  try{
+    const url='https://api.openweathermap.org/data/2.5/weather?lat='+reg.lat+'&lon='+reg.lon+'&appid='+WEATHER_API_KEY+'&units=metric&lang=ru';
+    const res=await fetch(url);
+    if(!res.ok)throw new Error('OWM '+res.status);
+    const d=await res.json();
+    state.outdoor={temp:Math.round(d.main.temp*10)/10,humidity:d.main.humidity,pressure:d.main.pressure,wind:Math.round(d.wind.speed*10)/10,description:d.weather[0].description,icon:owmIcon(d.weather[0].id),city:d.name,updated:new Date()};
+    addLog('🌤 Погода: '+state.outdoor.icon+' '+state.outdoor.temp+'°C','ok');
+    updateWeatherUI();
+  }catch(e){
+    try{
+      const url='https://api.open-meteo.com/v1/forecast?latitude='+reg.lat+'&longitude='+reg.lon+'&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code,surface_pressure&wind_speed_unit=ms';
+      const res=await fetch(url);
+      if(!res.ok)throw new Error('OM');
+      const d=await res.json(),c=d.current;
+      state.outdoor={temp:Math.round(c.temperature_2m*10)/10,humidity:c.relative_humidity_2m,pressure:Math.round(c.surface_pressure),wind:Math.round(c.wind_speed_10m*10)/10,description:wmoDesc(c.weather_code),icon:wmoIcon(c.weather_code),city:reg.name,updated:new Date()};
+      updateWeatherUI();
+    }catch(e2){state.outdoor=null;updateWeatherUI();}
+  }
+}
+function owmIcon(id){if(id>=200&&id<300)return'⛈️';if(id>=300&&id<400)return'🌦️';if(id>=500&&id<600)return'🌧️';if(id>=600&&id<700)return'🌨️';if(id>=700&&id<800)return'🌫️';if(id===800)return'☀️';if(id===801)return'🌤️';if(id===802)return'⛅';return'☁️';}
+function wmoIcon(c){if(c===0)return'☀️';if(c<=2)return'🌤️';if(c===3)return'☁️';if(c<=49)return'🌫️';if(c<=59)return'🌦️';if(c<=69)return'🌧️';if(c<=79)return'🌨️';if(c<=84)return'🌧️';return'⛈️';}
+function wmoDesc(c){const d={0:'ясно',1:'преим. ясно',2:'перем. облачность',3:'пасмурно',45:'туман',48:'изморозь',51:'морось',53:'морось',55:'сильная морось',61:'лёгкий дождь',63:'дождь',65:'сильный дождь',71:'лёгкий снег',73:'снег',75:'сильный снег',80:'ливень',81:'сильный ливень',82:'очень сильный ливень',95:'гроза',96:'гроза с градом',99:'гроза с сильным градом'};return d[c]||'перем. облачность';}
+
+// ═══════════════ ESP32 ═══════════════
+function startESPPolling(){
+  stopESPPolling();
+  if(!state.espIP)return;
+  state.espFailCount=0;state.espConnected=false;
+  updateEspUI('connecting');
+  setTimeout(()=>{espFetch();state.espInterval=setInterval(espFetch,state.cfg.pollInterval*1000);},300);
+}
+function stopESPPolling(){if(state.espInterval){clearInterval(state.espInterval);state.espInterval=null;}}
+async function espFetch(){
+  if(!state.espIP)return;
+  try{
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),3000);
+    const res=await fetch('http://'+state.espIP+'/data',{signal:controller.signal});
+    clearTimeout(timeout);
+    if(!res.ok)throw new Error('HTTP '+res.status);
+    const d=await res.json();
+    if(typeof d.temp==='number'&&isFinite(d.temp))state.tempAir=Math.round(d.temp*10)/10;
+    if(typeof d.humidity==='number'&&isFinite(d.humidity))state.humidity=Math.round(d.humidity);
+    if(typeof d.pressure==='number'&&isFinite(d.pressure))state.pressure=Math.round(d.pressure);
+    if(typeof d.soilTemp==='number'&&isFinite(d.soilTemp))state.tempSoil=d.soilTemp;
+    if(typeof d.co2==='number'&&isFinite(d.co2))state.co2=Math.round(d.co2);
+    if(typeof d.lux==='number'&&isFinite(d.lux))state.lux=Math.round(d.lux);
+    if(state.espFailCount>0)addLog('📡 ESP32 восстановлен: '+state.tempAir+'°C, '+state.humidity+'%','esp');
+    state.espFailCount=0;state.espConnected=true;
+    updateEspUI('connected');
+  }catch(e){
+    if(e.name==='AbortError')return;
+    state.espConnected=false;state.espFailCount++;
+    if(state.espFailCount>=3){addLog('❌ ESP32 ('+state.espIP+') не отвечает — опрос остановлен','err');stopESPPolling();updateEspUI('error');}
+  }
+}
+function retryEsp(){if(!state.espIP){openEspModal();return;}startESPPolling();toast('🔄 Повтор подключения к ESP32...');}
+function saveEspIp(){const ip=(el('esp-ip-input')?.value||'').trim();if(!ip){toast('⚠ Введите IP-адрес');return;}state.espIP=ip;localStorage.setItem('esp32_ip',ip);closeEspModal();setT('esp-ip-display',ip);startESPPolling();toast('📡 Подключение к ESP32...');}
+
+// ═══════════════ ОСВЕЩЕНИЕ ═══════════════
+function calcDayLength(lat,date=new Date()){
+  const doy=Math.floor((date-new Date(date.getFullYear(),0,0))/86400000);
+  const P=Math.asin(0.39795*Math.cos(0.2163108+2*Math.atan(0.9671396*Math.tan(0.00860*(doy-186)))));
+  const arg=(Math.sin(0.8333*Math.PI/180)+Math.sin(lat*Math.PI/180)*Math.sin(P))/(Math.cos(lat*Math.PI/180)*Math.cos(P));
+  const D=24-(24/Math.PI)*Math.acos(Math.max(-1,Math.min(1,arg)));
+  return Math.max(0,Math.min(24,Math.round(D*10)/10));
+}
+function calcSunTimes(lat,date=new Date()){const dl=calcDayLength(lat,date);const noon=13,half=dl/2;return{rise:noon-half,set:noon+half,dl};}
+function hm(h){let hh=Math.floor(h),mm=Math.round((h-hh)*60);if(mm===60){hh++;mm=0;}return pad(hh)+':'+pad(mm);}
+
+// ═══════════════ UI ОБНОВЛЕНИЕ ═══════════════
+function updateUI(){
+  updateClock();
+  updateDashboard();
+  updateSensors();
+  updateClimateToggles();
+  updateIrrigation();
+  updateLighting();
+  updateSystemBadges();
+  updateLogList();
+  updateAlarmUI();
+  drawSparklines();
+}
+function updateClock(){
+  const n=new Date();
+  setT('hdr-time',pad(n.getHours())+':'+pad(n.getMinutes())+':'+pad(n.getSeconds()));
+  setT('hdr-date',RU_DAYS[n.getDay()]+', '+n.getDate()+' '+RU_MONTHS[n.getMonth()]+' '+n.getFullYear());
+  setT('cm-time',pad(n.getHours())+':'+pad(n.getMinutes())+':'+pad(n.getSeconds()));
+}
+function updateDashboard(){
+  setH('db-temp',state.tempAir.toFixed(1)+'<span class="munit">°C</span>');
+  setH('db-hum',state.humidity+'<span class="munit">%</span>');
+  setH('db-co2',state.co2+'<span class="munit">ppm</span>');
+  setH('db-lux',state.lux+'<span class="munit">lx</span>');
+  btnToggle('qb-heater',state.heater,'🔥 Обогрев','btn-r');
+  btnToggle('qb-fan',state.fan,'💨 Вентил.','btn-g');
+  btnToggle('qb-humid',state.humidifier,'💧 Увлажн.','btn-i');
+}
+function updateSensors(){
+  setH('s-ta',state.tempAir.toFixed(1)+'<span class="munit">°C</span>');
+  setH('s-hu',state.humidity+'<span class="munit">%</span>');
+  setH('s-ts',state.tempSoil.toFixed(1)+'<span class="munit">°C</span>');
+  setH('s-pr',state.pressure+'<span class="munit">hPa</span>');
+  setH('s-co',state.co2+'<span class="munit">ppm</span>');
+  setH('s-lx',state.lux+'<span class="munit">lx</span>');
+  setW('s-co-b',Math.min(100,state.co2/10));
+  setW('s-lx-b',Math.min(100,state.lux/500));
+  const w1=el('wl1');if(w1){w1.textContent=state.waterLvl+'%';w1.className='badge '+(state.waterLvl>20?'b-ok':'b-danger');}
+  setW('wl1b',state.waterLvl);
+  const w2=el('wl2');if(w2)w2.textContent=state.condensate+'%';
+  setW('wl2b',state.condensate);
+}
+function updateClimateToggles(){
+  const tf=el('tog-fan'),th=el('tog-heater'),thi=el('tog-humid');
+  if(tf)tf.checked=state.fan;if(th)th.checked=state.heater;if(thi)thi.checked=state.humidifier;
+}
+function updateIrrigation(){
+  const sg=el('soil-grid');if(!sg)return;
+  sg.innerHTML=state.soil.map((v,i)=>{
+    const cls=state.pumps[i]?'watering':(v<state.cfg.soilMin?'dry':'');
+    const badgeCls=v>state.cfg.soilMin?'b-ok':'b-warn';
+    const barColor=v>state.cfg.soilMin?'var(--green)':'var(--warn)';
+    const btn=state.pumps[i]?'<button class="btn btn-w btn-full btn-sm" style="margin-top:8px" onclick="stopPump('+i+')">⏹ Стоп</button>':'<button class="btn btn-ghost btn-full btn-sm" style="margin-top:8px" onclick="startPumpManual('+i+')">💦 '+state.cfg.waterSec+'с</button>';
+    return '<div class="soil-card '+cls+'"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px"><span style="font-size:12px;font-weight:700">🌱 Грядка '+(i+1)+'</span><span class="badge '+badgeCls+'">'+v+'%</span></div><div class="prog"><div class="pf" style="width:'+v+'%;background:'+barColor+'"></div></div>'+btn+'</div>';
+  }).join('');
+  setW('irr-wl',state.waterLvl);
+  const ib=el('irr-wlb');if(ib){ib.textContent=state.waterLvl+'%';ib.className='badge '+(state.waterLvl>20?'b-ok':'b-danger');}
+}
+function updateLighting(){setH('l-lux',state.lux+'<span class="munit">lx</span>');}
+function updateSystemBadges(){
+  badge('sys-heater',state.heater,'ВКЛ','ВЫКЛ');
+  badge('sys-fan',state.fan,'ВКЛ','ВЫКЛ');
+  badge('sys-humid',state.humidifier,'ВКЛ','ВЫКЛ');
+  const wb=el('sys-water');if(wb){wb.textContent=state.waterLvl+'%';wb.className='badge '+(state.waterLvl>20?'b-ok':'b-danger');}
+}
+function updateLogList(){
+  const ll=el('log-list');if(!ll)return;
+  if(!state.logs.length){ll.innerHTML='<div style="text-align:center;color:var(--text-muted);font-size:14px;padding:10px">Нет событий</div>';return;}
+  const cls={err:'li-err',warn:'li-warn',auto:'li-auto',ok:'li-ok',esp:'li-esp'};
+  ll.innerHTML=state.logs.slice(0,15).map(l=>'<div class="log-item '+(cls[l.type]||'li-ok')+'"><span>'+l.text+'</span><span class="log-t">'+l.t+'</span></div>').join('');
+}
+function updateAlarmUI(){
+  const active=state.alarms,panel=el('alarm-list');if(!panel)return;
+  if(!active.length){panel.innerHTML='<div style="padding:14px 16px;font-size:15px;color:var(--text-muted)">Нет активных аварий ✓</div>';}
+  else{
+    const clsMap={crit:'alarm-sev-crit',warn:'alarm-sev-warn',info:'alarm-sev-info'};
+    panel.innerHTML=active.map(a=>{const ts=pad(a.ts.getHours())+':'+pad(a.ts.getMinutes());return '<div class="alarm-item"><span class="'+(clsMap[a.sev]||'')+'">'+a.text+'</span><span style="display:flex;align-items:center;gap:6px;flex-shrink:0"><span style="font-size:10px;color:var(--text-muted)">'+ts+'</span><button class="alarm-dismiss" onclick="clearAlarm(\''+a.id+'\')">✕</button></span></div>';}).join('');
+  }
+  const cnt=active.length,badge=el('alarm-count');
+  if(badge){badge.textContent=cnt;badge.style.display=cnt>0?'flex':'none';}
+}
+function updateEspUI(status){
+  const bar=el('esp-bar'),label=el('esp-label'),sub=el('esp-sub'),srcBadge=el('sensor-src-badge'),retry=el('esp-retry-btn');
+  if(!bar)return;
+  bar.className='esp-bar '+({connected:'connected',connecting:'connecting',error:'disconnected',disconnected:'disconnected'}[status]||'disconnected');
+  if(retry)retry.style.display=status==='error'?'inline-flex':'none';
+  switch(status){
+    case'connected':if(label)label.textContent='📡 ESP32 — '+state.espIP;if(sub)sub.textContent=state.tempAir+'°C · '+state.humidity+'% · онлайн';if(srcBadge){srcBadge.textContent='LIVE · ESP32';srcBadge.className='badge b-ok';}break;
+    case'connecting':if(label)label.textContent='⏳ Подключение...';if(sub)sub.textContent=state.espIP;if(srcBadge){srcBadge.textContent='SIM';srcBadge.className='badge b-warn';}break;
+    case'error':if(label)label.textContent='❌ ESP32 недоступен ('+state.espIP+')';if(sub)sub.textContent='Опрос остановлен · нажмите «Повторить»';if(srcBadge){srcBadge.textContent='SIM';srcBadge.className='badge b-warn';}break;
+    default:if(label)label.textContent='ESP32 не подключён';if(sub)sub.textContent='Нажмите «Настроить»';if(srcBadge){srcBadge.textContent='SIM';srcBadge.className='badge b-dim';}
+  }
+  setT('esp-ip-display',state.espIP||'Не задан — режим симуляции');
+}
+function updateWeatherUI(){
+  const w=state.outdoor;
+  if(!w){setT('ow-desc','Нет данных о погоде');setT('ow-updated','');return;}
+  setT('ow-icon',w.icon);setT('ow-temp',w.temp+'°C');setT('ow-desc',w.description);
+  setT('ow-hum','💧 '+w.humidity+'%');setT('ow-wind','💨 '+w.wind+' м/с');setT('ow-pres','📊 '+w.pressure+' hPa');setT('ow-updated','Обновлено: '+w.city);
+}
+function updateSeasonUI(){
+  const isSummer=state.cfg.season==='summer';
+  const bar=el('season-bar');if(bar)bar.className='season-bar '+state.cfg.season;
+  setH('season-label',isSummer?'☀️ Режим: ЛЕТО':'❄️ Режим: ЗИМА');
+  const bs=el('sbtn-summer'),bw=el('sbtn-winter');
+  if(bs)bs.className='season-btn'+(isSummer?' active summer':'');
+  if(bw)bw.className='season-btn'+(isSummer?'':' active winter');
+  const vmb=el('vent-mode-badge');if(vmb){vmb.textContent=isSummer?'ЛЕТО':'ЗИМА';vmb.className='badge '+(isSummer?'b-warn':'b-info');}
+  setT('vent-mode-hint',isSummer?'Забор свежего воздуха с улицы':'Рециркуляция внутри теплицы');
+  const lb=el('clim-season-lbl');if(lb)lb.textContent=isSummer?'ЛЕТО':'ЗИМА';
+  setH('clim-ttarget',(isSummer?'22':'18')+'<span class="munit">°C</span>');
+  setH('clim-htarget','70<span class="munit">%</span>');
+  updateClimateHints();
+}
+function updateClimateHints(){
+  const c=state.cfg;
+  setT('heat-hint','Вкл при <'+c.heaterOn+'°C, Выкл при >'+c.heaterOff+'°C');
+  setT('fan-hint','Вкл при >'+c.fanOn+'°C, Выкл при <'+c.fanOff+'°C');
+  setT('humid-hint','Вкл при <'+c.humidOn+'%, Выкл при >'+c.humidOff+'%');
+}
+
+// ═══════════════ СПАРКЛАЙНЫ ═══════════════
+function drawSparklines(){
+  spark('sp-temp',state.hist.temp,'#30d158');
+  spark('sp-hum',state.hist.hum,'#0a84ff');
+  spark('sp-co2',state.hist.co2,'#ff9f0a');
+  spark('sp-lux',state.hist.lux,'#ffd60a');
+}
+function spark(cid,data,color){
+  const c=el(cid);if(!c||data.length<2)return;
+  const dpr=window.devicePixelRatio||1,W=c.offsetWidth||120,H=c.offsetHeight||24;
+  c.width=W*dpr;c.height=H*dpr;c.style.width=W+'px';c.style.height=H+'px';
+  const ctx=c.getContext('2d');ctx.scale(dpr,dpr);ctx.clearRect(0,0,W,H);
+  const mn=Math.min(...data),mx=Math.max(...data),rng=mx-mn||1;
+  const xs=i=>(i/(data.length-1))*W,ys=v=>H-((v-mn)/rng)*(H-2)-1;
+  ctx.beginPath();ctx.moveTo(xs(0),ys(data[0]));
+  for(let i=1;i<data.length;i++)ctx.lineTo(xs(i),ys(data[i]));
+  ctx.strokeStyle=color;ctx.lineWidth=1.5;ctx.stroke();
+  ctx.lineTo(xs(data.length-1),H);ctx.lineTo(0,H);ctx.closePath();
+  ctx.globalAlpha=0.18;ctx.fillStyle=color;ctx.fill();ctx.globalAlpha=1;
+}
+
+// ═══════════════ ХЕЛПЕРЫ UI ═══════════════
+function btnToggle(id,on,label,onCls){const e=el(id);if(!e)return;e.className='btn '+(on?onCls:'btn-ghost');e.textContent=(on?'⏹ ':'')+label;}
+function badge(id,on,onT,offT){const e=el(id);if(!e)return;e.textContent=on?onT:offT;e.className='badge '+(on?'b-ok':'b-dim');}
+let _toastTimer=null;
+function toast(msg){const t=el('toast');if(!t)return;t.textContent=msg;t.classList.add('show');clearTimeout(_toastTimer);_toastTimer=setTimeout(()=>t.classList.remove('show'),2200);}
+
+// ═══════════════ НАВИГАЦИЯ ═══════════════
+const TITLES={dashboard:'Теплица',sensors:'Датчики',climate:'Климат',irrigation:'Полив',lighting:'Освещение',cameras:'Камеры',settings:'Настройки',more:'Ещё'};
+const PARENT={sensors:'more',lighting:'more',settings:'more'};
+function switchTab(tab){
+  haptic();
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.querySelectorAll('.nb').forEach(b=>b.classList.remove('active'));
+  const p=el('page-'+tab);if(p)p.classList.add('active');
+  const n=el('nav-'+(PARENT[tab]||tab));if(n)n.classList.add('active');
+  setT('large-title',TITLES[tab]||'Теплица');setT('nav-title',TITLES[tab]||'Теплица');
+  const lt=el('lt-sub');if(lt)lt.classList.toggle('hide',tab!=='dashboard');
+  const bk=el('nav-back');if(bk)bk.classList.toggle('show',!!PARENT[tab]);
+  if(_alarmOpen)toggleAlarmPanel();
+  window.scrollTo(0,0);
+  if(tab==='lighting')updateLightingPage();
+  if(tab==='cameras')renderCameras();
+  if(tab==='settings'){renderCropPresetCards();updateEspCodeHint();}
+}
+function goBack(){switchTab('more');}
+
+// ═══════════════ СЕЗОН / АВТО ═══════════════
+function setSeason(s){haptic();state.cfg.season=s;updateSeasonUI();addLog('🔄 Сезон: '+(s==='summer'?'ЛЕТО':'ЗИМА'),'ok');toast(s==='summer'?'☀️ ЛЕТО':'❄️ ЗИМА');saveCfg();}
+function toggleAuto(){const c=el('tog-auto');if(!c)return;haptic();const on=c.checked;state.cfg.autoMode=on;const b=el('auto-badge');if(b){b.className='auto-badge '+(on?'on':'off');b.textContent=on?'● ВКЛ':'○ ВЫКЛ';}addLog('🤖 Авторежим '+(on?'ВКЛ':'ВЫКЛ'),on?'auto':'warn');toast('Авторежим '+(on?'включён':'выключен'));saveCfg();}
+
+// ═══════════════ НАСТРОЙКИ ═══════════════
+function adj(key,delta){
+  if(key==='pollInterval'){state.cfg.pollInterval=clamp(state.cfg.pollInterval+delta,1,30);const e=el('sv-pollInterval');if(e)e.textContent=state.cfg.pollInterval;if(state.espIP)startESPPolling();saveCfg();return;}
+  state.cfg[key]=clamp(state.cfg[key]+delta,(key==='co2Alert'?400:key==='soilMin'?10:key==='waterSec'?5:5),(key==='co2Alert'?2500:key==='soilMin'?90:key==='waterSec'?300:40));
+  const e=el('sv-'+key);if(e)e.textContent=state.cfg[key];
+  updateClimateHints();saveCfg();
+}
+function resetSettings(){state.cfg={heaterOn:18,heaterOff:24,fanOn:28,fanOff:25,humidOn:65,humidOff:80,co2Alert:1500,soilMin:55,waterSec:45,season:'summer',autoMode:true,region:'gidighici',crop:'tomato',pollInterval:3,notifyAlarms:true,notifyWarns:true,vibrate:true};saveCfg();updateSettingsUI();renderCropPresetCards();toast('↺ Настройки сброшены');}
+function clearLogs(){state.logs=[];updateLogList();toast('Лог очищен');}
+function clearAlarms(){dismissAllAlarms();toast('Аварии очищены');}
+function saveCfg(){try{localStorage.setItem('teplitsa_cfg',JSON.stringify(state.cfg));}catch(e){}}
+function updateSettingsUI(){
+  ['heaterOn','heaterOff','fanOn','humidOn','humidOff','co2Alert','soilMin','waterSec'].forEach(k=>{const e=el('sv-'+k);if(e)e.textContent=state.cfg[k];});
+  const pi=el('sv-pollInterval');if(pi)pi.textContent=state.cfg.pollInterval;
+  updateClimateHints();
+}
+
+// ═══════════════ ПРЕСЕТЫ КУЛЬТУР ═══════════════
+function applyCropPreset(cropKey){
+  const p=CROP_PRESETS[cropKey];if(!p)return;
+  ['heaterOn','heaterOff','fanOn','fanOff','humidOn','humidOff','co2Alert','soilMin','waterSec'].forEach(k=>state.cfg[k]=p[k]);
+  state.cfg.crop=cropKey;
+  ['crop-select','crop-sel'].forEach(id=>{const s=el(id);if(s)s.value=cropKey;});
+  setT('crop-bar-icon',p.icon);setT('crop-bar-name',p.name);setT('crop-bar-desc',p.desc);
+  updateSettingsUI();renderCropPresetCards();updateClimateHints();updateLightingPage();saveCfg();
+  addLog('🌱 Режим: '+p.name,'ok');toast('🌱 '+p.name+' активирован');
+}
+function onCropPresetChange(){applyCropPreset((el('crop-select')||{}).value);}
+function renderCropPresetCards(){
+  const g=el('crop-preset-grid');if(!g)return;
+  g.innerHTML=Object.entries(CROP_PRESETS).map(([k,p])=>'<div class="crop-preset-card'+(k===state.cfg.crop?' active':'')+'" onclick="applyCropPreset(\''+k+'\')"><div class="cp-icon">'+p.icon+'</div><div class="cp-name">'+p.name.replace(/^\S+\s/,'')+'</div><div class="cp-desc">'+p.desc+'</div><div class="cp-info"><span>🌡 '+p.heaterOn+'–'+p.heaterOff+'°C</span><span>💧 '+p.humidOn+'–'+p.humidOff+'%</span></div></div>').join('');
+}
+
+// ═══════════════ ОСВЕЩЕНИЕ СТРАНИЦА ═══════════════
+function updateLightingPage(){
+  const reg=REGIONS[state.cfg.region],crop=CROPS[state.cfg.crop];if(!reg||!crop)return;
+  const now=new Date(),sun=calcSunTimes(reg.lat,now),need=(crop.min+crop.max)/2,supp=Math.max(0,need-sun.dl);
+  setT('pr-region',reg.name);setT('pr-rise',hm(sun.rise));setT('pr-set',hm(sun.set));
+  setT('pr-natural',sun.dl.toFixed(1)+' ч');setT('pr-need',crop.min+'–'+crop.max+' ч ('+crop.name+')');
+  setT('pr-supp',supp>0?rndn(supp,1)+' ч':'Не нужна ✓');setH('l-photo',rndn(sun.dl,1)+'<span class="munit">ч</span>');
+  const rs=el('region-sel');if(rs&&rs.value!==state.cfg.region)rs.value=state.cfg.region;
+  const sched=el('led-schedule');if(!sched)return;
+  if(supp>0){const h=supp/2;sched.innerHTML='<div class="sr"><span>🌅 Досветка утром</span><span class="sr-t">'+hm(sun.rise-h)+' – '+hm(sun.rise)+'</span></div><div class="sr"><span>☀️ Солнце</span><span class="sr-t">'+hm(sun.rise)+' – '+hm(sun.set)+'</span></div><div class="sr"><span>🌆 Досветка вечером</span><span class="sr-t">'+hm(sun.set)+' – '+hm(sun.set+h)+'</span></div><div class="sr"><span>🌙 Темнота</span><span class="sr-t">'+hm(sun.set+h)+' – '+hm(sun.rise-h+24)+'</span></div>';}
+  else{sched.innerHTML='<div class="sr"><span>☀️ Солнце (достаточно)</span><span class="sr-t">'+hm(sun.rise)+' – '+hm(sun.set)+'</span></div><div class="sr"><span>🌙 Темнота</span><span class="sr-t">'+hm(sun.set)+' – '+hm(sun.rise+24)+'</span></div>';}
+}
+function onRegionChange(){state.cfg.region=el('region-sel')?.value||state.cfg.region;state.cfg.crop=el('crop-sel')?.value||state.cfg.crop;updateLightingPage();saveCfg();fetchWeather();}
+function onCropChange(){state.cfg.crop=el('crop-sel')?.value||state.cfg.crop;updateLightingPage();saveCfg();}
+
+// ═══════════════ КАМЕРЫ ═══════════════
+function renderCameras(){
+  const thumbs=el('cam-thumbs'),settings=el('cam-settings'),cams=state.cameras;
+  if(thumbs){thumbs.innerHTML=cams.map((cam,i)=>'<div class="cam-thumb'+(i===state.selCam?' sel':'')+'" onclick="selectCam('+i+')">'+(cam.url?'<img src="'+cam.url+'" alt="'+cam.name+'" onerror="this.style.display=\'none\'" style="width:100%;height:100%;object-fit:cover;display:block">':'')+'<div class="cam-ph"'+(cam.url?' style="display:none"':'')+'><span class="ci">📷</span><span>'+cam.label+'</span></div><div class="cam-ov"><span class="cam-tag">'+cam.name+'</span></div></div>').join('');}
+  if(settings){settings.innerHTML=cams.map((cam,i)=>'<div style="margin-bottom:8px"><div style="font-size:13px;color:var(--text-muted);margin-bottom:4px">'+cam.name+' — '+cam.label+'</div><div class="url-row"><input class="url-inp" inputmode="url" autocapitalize="none" autocorrect="off" id="curl-'+i+'" placeholder="http://192.168.x.x/mjpeg или /snapshot" value="'+cam.url+'"><button class="btn btn-g btn-sm" style="flex-shrink:0;min-width:44px" onclick="applyCamUrl('+i+')">▶</button></div></div>').join('');}
+}
+function selectCam(index){state.selCam=index;const cam=state.cameras[index];setT('cm-label',cam.name+' — '+cam.label);const img=el('cm-img'),ph=el('cm-ph');if(cam.url){if(img){img.src=cam.url;img.style.display='block';}if(ph)ph.style.display='none';}else{if(img)img.style.display='none';if(ph)ph.style.display='flex';}renderCameras();}
+function applyCamUrl(index){const url=(el('curl-'+index)?.value||'').trim();state.cameras[index].url=url;selectCam(index);toast(url?'📷 '+state.cameras[index].name+' подключена':'📷 URL очищен');}
+
+// ═══════════════ МОДАЛКИ ═══════════════
+function openEspModal(){const inp=el('esp-ip-input');if(inp)inp.value=state.espIP;const m=el('modal-esp');if(m)m.classList.remove('hidden');}
+function closeEspModal(){const m=el('modal-esp');if(m)m.classList.add('hidden');if(!state.espIP){addLog('📊 Режим симуляции (ESP32 не задан)','warn');updateEspUI('disconnected');}}
+function toggleAlarmPanel(){_alarmOpen=!_alarmOpen;const p=el('alarm-panel');if(p)p.classList.toggle('open',_alarmOpen);}
+
+// ═══════════════ КОД ESP32 ═══════════════
+function updateEspCodeHint(){
+  const hint=el('esp-code-hint');if(!hint)return;
+  hint.innerHTML='#include &lt;WiFi.h&gt;<br>#include &lt;WebServer.h&gt;<br>#include &lt;DHT.h&gt;<br><br>const char* ssid = "ВАШ_WIFI";<br>const char* password = "ВАШ_ПАРОЛЬ";<br>#define DHTPIN 15<br>#define DHTTYPE DHT22<br>DHT dht(DHTPIN, DHTTYPE);<br>WebServer server(80);<br><br>void handleData() {<br>&nbsp;&nbsp;float t = dht.readTemperature();<br>&nbsp;&nbsp;float h = dht.readHumidity();<br>&nbsp;&nbsp;String j = "{\\"temp\\":" + String(t, 1) +<br>&nbsp;&nbsp;&nbsp;&nbsp;",\\"humidity\\":" + String(h, 1) + "}";<br>&nbsp;&nbsp;server.sendHeader("Access-Control-Allow-Origin", "*");<br>&nbsp;&nbsp;server.send(200, "application/json", j);<br>}<br>void setup() {<br>&nbsp;&nbsp;Serial.begin(115200);<br>&nbsp;&nbsp;dht.begin();<br>&nbsp;&nbsp;WiFi.begin(ssid, password);<br>&nbsp;&nbsp;while (WiFi.status() != WL_CONNECTED) delay(500);<br>&nbsp;&nbsp;Serial.println(WiFi.localIP());<br>&nbsp;&nbsp;server.on("/data", handleData);<br>&nbsp;&nbsp;server.begin();<br>}<br>void loop() { server.handleClient(); }';
+}
+
+// ═══════════════ ГЛОБАЛЬНЫЕ ФУНКЦИИ ═══════════════
+window.switchTab=switchTab;window.goBack=goBack;window.setSeason=setSeason;window.toggleAuto=toggleAuto;
+window.adj=adj;window.resetSettings=resetSettings;window.clearLogs=clearLogs;window.clearAlarms=clearAlarms;
+window.dismissAllAlarms=dismissAllAlarms;window.applyCropPreset=applyCropPreset;
+window.onCropPresetChange=onCropPresetChange;window.onRegionChange=onRegionChange;window.onCropChange=onCropChange;
+window.waterAll=waterAll;window.manualToggle=manualToggle;window.toggleAlarmPanel=toggleAlarmPanel;
+window.openEspModal=openEspModal;window.closeEspModal=closeEspModal;window.saveEspIp=saveEspIp;window.retryEsp=retryEsp;
+window.stopPump=stopPump;window.startPumpManual=startPumpManual;window.clearAlarm=clearAlarm;
+window.selectCam=selectCam;window.applyCamUrl=applyCamUrl;
+
+// ═══════════════ iOS: ХАПТИК, ШАПКА, КЛАВИАТУРА ═══════════════
+function haptic(){
+  try{
+    if(navigator.vibrate){navigator.vibrate(10);return;}
+    // iOS 17.4+: <input switch> даёт системный тактильный отклик
+    const l=document.createElement('label');
+    l.setAttribute('aria-hidden','true');
+    l.style.cssText='position:fixed;left:-9999px;top:0;opacity:0;pointer-events:none';
+    const i=document.createElement('input');i.type='checkbox';i.setAttribute('switch','');
+    l.appendChild(i);document.body.appendChild(l);l.click();
+    setTimeout(()=>l.remove(),60);
+  }catch(e){}
+}
+function initIOS(){
+  const nb=el('navbar');
+  const onScroll=()=>nb&&nb.classList.toggle('scrolled',window.scrollY>34);
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  if(window.visualViewport){
+    const vv=window.visualViewport;
+    const f=()=>document.documentElement.style.setProperty('--kb',Math.max(0,window.innerHeight-vv.height-vv.offsetTop)+'px');
+    vv.addEventListener('resize',f);vv.addEventListener('scroll',f);
+  }
+  const inp=el('esp-ip-input');
+  if(inp)inp.addEventListener('keydown',e=>{if(e.key==='Enter')saveEspIp();});
+  // закрыть панель аварий тапом вне её
+  document.addEventListener('click',e=>{if(_alarmOpen&&!e.target.closest('#alarm-panel')&&!e.target.closest('.nav-act'))toggleAlarmPanel();});
+}
+
+// ═══════════════ ЗАПУСК ═══════════════
+function initHistory(){for(let i=0;i<30;i++)simulate();}
+function boot(){
+  initIOS();
+  initHistory();
+  addLog('✅ Система запущена v5.2 iOS (одним файлом)','ok');
+  addLog('🤖 Авторежим активен','auto');
+  addLog('📡 Ожидание подключения ESP32...','warn');
+  updateSeasonUI();
+  updateSettingsUI();
+  renderCropPresetCards();
+  updateEspCodeHint();
+  renderCameras();
+  updateUI();
+  drawSparklines();
+  updateLightingPage();
+  if(state.espIP){setT('esp-ip-display',state.espIP);startESPPolling();}else{setTimeout(()=>openEspModal(),800);}
+  fetchWeather();
+  setInterval(()=>{simulate();autoRun();checkAlarms();updateUI();drawSparklines();},2000);
+  setInterval(fetchWeather,10*60*1000);
+}
+boot();
+console.log('🌿 Умная Теплица v5.2 iOS — готово! (один файл)');
+})();
+</script>
+</body>
+</html>
